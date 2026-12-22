@@ -92,6 +92,8 @@ location:
     - 'mexico|guadalajara|brazil|são paulo|sao paulo|costa rica|argentina|colombia|chile'
 
 sponsorship:
+  # Sentence-scoped negation rule (filters/sponsorship.py); handles 'U.S.' abbreviations.
+  sentence_negation_rule: true
   red_flags:
     - 'no (visa )?sponsorship'
     - 'not (be )?(able to )?(provide|offer) (visa |immigration )?sponsorship'
@@ -110,6 +112,8 @@ sponsorship:
     - '(not|unable to|cannot|can.t)(?:u\.s\.|[^.]){0,120}support(?:u\.s\.|[^.]){0,40}sponsorship'
     - 'not (be )?(eligible|able) [^.]{0,40}(opt|cpt|f-?1)'
     - 'ts/sci|polygraph|public trust'
+    - '(do|does|will|would) not require[^.]{0,80}(sponsorship|work authorization)'
+    - 'not require employer[- ]sponsored'
   green_flags:
     - 'visa sponsorship (is )?(available|offered|provided)'
     - 'will sponsor'

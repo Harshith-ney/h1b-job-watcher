@@ -11,8 +11,7 @@ defaults:
   priority: normal
 
 # collector: amazon | apple | workday | eightfold | greenhouse | ashby | lever
-# Run `python main.py probe` after editing. Anything marked VERIFY was written against the
-# site's known public API shape but not live-tested.
+# Run `python main.py probe` after editing.
 companies:
   amazon:
     name: Amazon
@@ -22,7 +21,7 @@ companies:
     max_pages: 3                 # sorted by recent; 300 newest per query is plenty every 2h
     queries: ["software development engineer", "software dev engineer", "machine learning engineer", "new grad", "AI engineer"]
 
-  microsoft:                     # VERIFY — Microsoft moved careers to Eightfold in 2025
+  microsoft:
     name: Microsoft
     enabled: true
     priority: high
@@ -75,7 +74,7 @@ companies:
     site: External
     queries: ["software engineer", "AI engineer", "college graduate"]
 
-  adobe:                         # VERIFY site name
+  adobe:
     name: Adobe
     enabled: true
     collector: workday
@@ -84,7 +83,7 @@ companies:
     site: external_experienced
     queries: ["software engineer", "machine learning engineer", "university", "AI engineer"]
 
-  paypal:                        # VERIFY
+  paypal:
     name: PayPal
     enabled: true
     collector: workday
@@ -99,7 +98,7 @@ companies:
     collector: greenhouse
     board: doordashusa
 
-  qualcomm:                      # VERIFY — Eightfold
+  qualcomm:
     name: Qualcomm
     enabled: true
     collector: eightfold
@@ -110,7 +109,7 @@ companies:
     max_pages: 3
     queries: ["software engineer", "machine learning engineer", "AI engineer", "full stack", "backend", "college graduate"]
 
-  snowflake:                     # VERIFY — guess: Ashby board
+  snowflake:
     name: Snowflake
     enabled: true
     collector: ashby
@@ -118,14 +117,14 @@ companies:
 
   amd:
     name: AMD
-    enabled: true
+    enabled: false   # Dec 2026: timing out since Dec 17; policy-watch (68% restricted)
     collector: jibe
     host: careers.amd.com
     filters: {country: "United States", categories: "Engineering"}
     max_pages: 5                 # 10 per page, newest first: 50 newest per query each run
     queries: ["software", "machine learning", "AI engineer"]
 
-  cisco:                         # VERIFY — guess: Workday
+  cisco:
     name: Cisco
     enabled: true
     collector: workday
