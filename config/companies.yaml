@@ -284,3 +284,81 @@ companies:
     max_pages: 4
     queries: ["software engineer", "software development engineer", "machine learning engineer", "AI engineer"]
     skip_exclude_title: ['\bsenior\b', '\bsr\.?\b']   # Dell 'Software Senior Engineer'; years filter caps at 4
+
+  reddit:   # comeback list, Dec 2026
+    name: Reddit
+    enabled: true
+    collector: greenhouse
+    board: reddit
+
+  discord:   # comeback list, Dec 2026
+    name: Discord
+    enabled: true
+    collector: greenhouse
+    board: discord
+
+  notion:   # comeback list, Dec 2026
+    name: Notion
+    enabled: true
+    collector: ashby
+    board: notion
+
+  mongodb:   # comeback list, Dec 2026
+    name: MongoDB
+    enabled: true
+    collector: greenhouse
+    board: mongodb
+
+  sentry:   # comeback list, Dec 2026
+    name: Sentry
+    enabled: true
+    collector: ashby
+    board: sentry
+
+  dropbox:   # comeback list, Dec 2026
+    name: Dropbox
+    enabled: true
+    collector: greenhouse
+    board: dropbox
+
+  duolingo:   # comeback list, Dec 2026
+    name: Duolingo
+    enabled: true
+    collector: greenhouse
+    board: duolingo
+
+  figma:   # comeback list, Dec 2026
+    name: Figma
+    enabled: true
+    collector: greenhouse
+    board: figma
+
+  cloudflare:   # comeback list, Dec 2026
+    name: Cloudflare
+    enabled: true
+    collector: greenhouse
+    board: cloudflare
+
+  datadog:   # comeback list, Dec 2026
+    name: Datadog
+    enabled: true
+    collector: greenhouse
+    board: datadog
+
+  plaid:   # comeback list, Dec 2026
+    name: Plaid
+    enabled: true
+    collector: ashby
+    board: plaid
+
+  airtable:   # comeback list, Dec 2026
+    name: Airtable
+    enabled: true
+    collector: greenhouse
+    board: airtable
+
+  patreon:   # comeback list, Dec 2026
+    name: Patreon
+    enabled: true
+    collector: ashby
+    board: patreon
